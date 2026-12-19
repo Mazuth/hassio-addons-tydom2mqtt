@@ -1,7 +1,6 @@
-ARG BUILD_FROM=ghcr.io/home-assistant/amd64-base:3.18
-FROM ${BUILD_FROM}
+FROM python:3.11-alpine3.22
 
-RUN apk add --no-cache python3 py3-pip git
+RUN apk add --no-cache git
 
 WORKDIR /app
 RUN git clone --depth 1 --branch fix/tydom-stale-state https://github.com/Mazuth/tydom2mqtt.git /tmp/src \
