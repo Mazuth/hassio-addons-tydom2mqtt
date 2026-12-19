@@ -4,7 +4,6 @@
   "slug": "tydom2mqtt_fix",
   "description": "Deltadore Tydom to MQTT Bridge - fork avec correctif états volets/DVI",
   "arch": ["aarch64", "amd64", "armv7"],
-  "image": "mazuth/tydom2mqtt-fix-{arch}",
   "startup": "application",
   "boot": "auto",
   "services": ["mqtt:need"],
